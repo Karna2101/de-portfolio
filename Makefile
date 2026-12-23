@@ -10,7 +10,7 @@ setup:           ## install pinned dependencies
 lint:            ## check style and types
 > uv run ruff check .
 > uv run ruff format --check .
-> uv run mypy projects tests
+> uv run mypy
 
 fmt:             ## auto-format code
 > uv run ruff format .
